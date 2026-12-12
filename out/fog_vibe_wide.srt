@@ -1,0 +1,39 @@
+1
+00:00:01,100 --> 00:00:03,365
+雾，是贴在地面上的云。
+Fog is a cloud that has settled on the ground.
+
+2
+00:00:03,765 --> 00:00:06,807
+空气里，其实一直藏着看不见的水汽。
+The air has always held invisible water vapor.
+
+3
+00:00:07,507 --> 00:00:11,684
+入夜后，地面先冷下来，贴地的那层空气也跟着降温。
+After dusk the ground cools, and the air above it follows.
+
+4
+00:00:11,984 --> 00:00:15,335
+冷到露点，水汽就凝成一颗颗微小的水滴。
+Cooled to the dew point, vapor condenses into tiny droplets.
+
+5
+00:00:15,734 --> 00:00:18,609
+空中的浮尘，给了它们落脚的地方。
+Airborne dust gives them a place to settle.
+
+6
+00:00:18,909 --> 00:00:22,364
+亿万颗小水滴悬在半空，把大地轻轻裹住。
+Billions of droplets hang in the air and softly wrap the land.
+
+7
+00:00:22,765 --> 00:00:25,893
+当能见度低于一公里，我们才叫它——雾。
+Below one kilometer of visibility, we call it fog.
+
+8
+00:00:26,492 --> 00:00:30,553
+所以雾并不神秘，它只是一朵，暂时落下来的云。
+Fog is no mystery — just a cloud that has come down for a while.

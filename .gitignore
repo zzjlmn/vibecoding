@@ -1,0 +1,22 @@
+# 运行环境
+.venv/
+__pycache__/
+*.pyc
+
+# 中间产物
+work/
+
+# 系统文件
+.DS_Store
+
+# 大体积/可重建的音频中间产物
+out/*_raw.wav
+out/audio_mix*.wav
+out/narration_v2.wav
+out/voice_only*.wav
+out/audio_voice_only.wav
+
+# 历史版本成片（本地保留）
+out/fog_vibe_9x16.mp4
+out/fog_vibe_v2_9x16.mp4
+out/fog_vibe_v2_voice_9x16.mp4
